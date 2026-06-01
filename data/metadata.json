@@ -1,0 +1,142 @@
+[
+  {
+    "filename": "sbi-small-cap-sid.pdf",
+    "source_url": "https://www.sbimf.com/en-us/offer-document-sid-kim",
+    "scheme_name": "SBI Small Cap Fund",
+    "document_type": "SID",
+    "last_updated": "2026-05-30"
+  },
+  {
+    "filename": "sbi-small-cap-kim.pdf",
+    "source_url": "https://www.sbimf.com/en-us/offer-document-sid-kim",
+    "scheme_name": "SBI Small Cap Fund",
+    "document_type": "KIM",
+    "last_updated": "2026-05-30"
+  },
+  {
+    "filename": "sbi-small-cap-factsheet.pdf",
+    "source_url": "https://www.sbimf.com/en-us/downloads/factsheets",
+    "scheme_name": "SBI Small Cap Fund",
+    "document_type": "Factsheet",
+    "last_updated": "2026-05-30"
+  },
+  {
+    "filename": "sbi-nifty-next-50-sid.pdf",
+    "source_url": "https://www.sbimf.com/en-us/offer-document-sid-kim",
+    "scheme_name": "SBI Nifty Next 50 Index Fund",
+    "document_type": "SID",
+    "last_updated": "2026-05-30"
+  },
+  {
+    "filename": "sbi-nifty-next-50-kim.pdf",
+    "source_url": "https://www.sbimf.com/en-us/offer-document-sid-kim",
+    "scheme_name": "SBI Nifty Next 50 Index Fund",
+    "document_type": "KIM",
+    "last_updated": "2026-05-30"
+  },
+  {
+    "filename": "sbi-nifty-next-50-factsheet.pdf",
+    "source_url": "https://www.sbimf.com/en-us/downloads/factsheets",
+    "scheme_name": "SBI Nifty Next 50 Index Fund",
+    "document_type": "Factsheet",
+    "last_updated": "2026-05-30"
+  },
+  {
+    "filename": "sbi-childrens-benefit-sid.pdf",
+    "source_url": "https://www.sbimf.com/en-us/offer-document-sid-kim",
+    "scheme_name": "SBI Children's Benefit Fund Investment Plan",
+    "document_type": "SID",
+    "last_updated": "2026-05-30"
+  },
+  {
+    "filename": "sbi-childrens-benefit-kim.pdf",
+    "source_url": "https://www.sbimf.com/en-us/offer-document-sid-kim",
+    "scheme_name": "SBI Children's Benefit Fund Investment Plan",
+    "document_type": "KIM",
+    "last_updated": "2026-05-30"
+  },
+  {
+    "filename": "sbi-childrens-benefit-factsheet.pdf",
+    "source_url": "https://www.sbimf.com/en-us/downloads/factsheets",
+    "scheme_name": "SBI Children's Benefit Fund Investment Plan",
+    "document_type": "Factsheet",
+    "last_updated": "2026-05-30"
+  },
+  {
+    "filename": "sbi-gold-fund-sid.pdf",
+    "source_url": "https://www.sbimf.com/en-us/offer-document-sid-kim",
+    "scheme_name": "SBI Gold Fund",
+    "document_type": "SID",
+    "last_updated": "2026-05-30"
+  },
+  {
+    "filename": "sbi-gold-fund-kim.pdf",
+    "source_url": "https://www.sbimf.com/en-us/offer-document-sid-kim",
+    "scheme_name": "SBI Gold Fund",
+    "document_type": "KIM",
+    "last_updated": "2026-05-30"
+  },
+  {
+    "filename": "sbi-gold-fund-factsheet.pdf",
+    "source_url": "https://www.sbimf.com/en-us/downloads/factsheets",
+    "scheme_name": "SBI Gold Fund",
+    "document_type": "Factsheet",
+    "last_updated": "2026-05-30"
+  },
+  {
+    "filename": "sbi-magnum-multiplier-sid.pdf",
+    "source_url": "https://www.sbimf.com/en-us/offer-document-sid-kim",
+    "scheme_name": "SBI Magnum Multiplier Fund",
+    "document_type": "SID",
+    "last_updated": "2026-05-30"
+  },
+  {
+    "filename": "sbi-magnum-multiplier-kim.pdf",
+    "source_url": "https://www.sbimf.com/en-us/offer-document-sid-kim",
+    "scheme_name": "SBI Magnum Multiplier Fund",
+    "document_type": "KIM",
+    "last_updated": "2026-05-30"
+  },
+  {
+    "filename": "sbi-magnum-multiplier-factsheet.pdf",
+    "source_url": "https://www.sbimf.com/en-us/downloads/factsheets",
+    "scheme_name": "SBI Magnum Multiplier Fund",
+    "document_type": "Factsheet",
+    "last_updated": "2026-05-30"
+  },
+  {
+    "filename": "capital-gains-taxation-guide.pdf",
+    "source_url": "https://www.amfiindia.com/investor-corner",
+    "scheme_name": "general",
+    "document_type": "Guide",
+    "last_updated": "2026-05-30"
+  },
+  {
+    "filename": "how-to-download-account-statement.pdf",
+    "source_url": "https://www.amfiindia.com/investor-corner",
+    "scheme_name": "general",
+    "document_type": "Guide",
+    "last_updated": "2026-05-30"
+  },
+  {
+    "filename": "investor-rights-guide.pdf",
+    "source_url": "https://www.sebi.gov.in",
+    "scheme_name": "regulatory",
+    "document_type": "Guide",
+    "last_updated": "2026-05-30"
+  },
+  {
+    "filename": "mutual-fund-basics.pdf",
+    "source_url": "https://www.sbimf.com/en-us/investor-corner/investor-education",
+    "scheme_name": "general",
+    "document_type": "Guide",
+    "last_updated": "2026-05-30"
+  },
+  {
+    "filename": "taxation-of-mutual-funds.pdf",
+    "source_url": "https://www.sbimf.com/en-us/investor-corner/investor-education",
+    "scheme_name": "general",
+    "document_type": "Guide",
+    "last_updated": "2026-05-30"
+  }
+]
